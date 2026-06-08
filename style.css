@@ -1,0 +1,51 @@
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffff
+}
+
+.menu{
+    width: 610px;
+    margin: 30px auto 15px;
+}
+.menu a{
+    display: inline-block;
+    width: 80px;
+    padding: 3px 0;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    background-color: coral;
+    border: 1px solid black;
+}
+.menu .Activo{
+    background-color: rgb(32, 197, 32);
+    color: rgb(0, 0, 0);
+}
+.Contenedor{
+    color: rgb(10, 106, 185);
+    background-color: rgb(177, 177, 177);
+    width: 320px;
+    padding: 25px;
+    margin: 0px auto;
+}
+.Titulo{
+    width: 200px;
+    border-left: 5px solid rgb(80, 80, 218);
+    color: black;
+    background-color: rgb(177, 177, 177);
+}
+.Registro{
+    background-color: rgb(177, 177, 177);
+}
+
+.Advertencia{
+    text-decoration-color: black;
+    background-color: white;
+}
+button{
+    align-content: ;
+    color: white;
+    background-color: rgb(54, 188, 241);
+    width: 80px;
+}
